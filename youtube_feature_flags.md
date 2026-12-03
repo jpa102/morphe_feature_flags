@@ -55,3 +55,13 @@
 # from 21.42.243
 
 * 45817650 - colored gradient effect inside "You / Library" page (like in YT Music) `゜`
+
+# from 21.47.483
+
+* 45787901 - remove the native seekbar thumbnail in the shorts player from view
+* 45801619 - adjust the new category bar by moving it to the left by few pixels
+* 45813220 - hide the toolbar but not the home filter / category bar when scrolling
+* 45812608 - hide the toolbar and home filter / category bar together when scrolling
+* 45817013 - THIS WILL CRASH THE APP (java.lang.StackOverflowError) `$`
+* 1073815721 - pill design for the new home category bar (block it for the red underline version)
+* 1073881260 - red tint glow at the selected pill in the new home filter / category bar
