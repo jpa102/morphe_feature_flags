@@ -12,7 +12,9 @@
 > * `？` are flags that only show up when blocking other flags
 > * `×` are flags that only work when other flags are blocked
 > * `゜` has a different behavior *(buggy a/b testing flag? a "dependency" of a flag? short-lived a/b testing flag? buggy when blocked? only god knows this)*
+> * `<` are flags only available and working in *older* versions (has an effect if blocked or forced)
 > * flags that are `styled` like this need to be active for the feature to work properly
+> * [flag descriptions that are hyperlinked are found by other users](#)
 >
 > it's advised that you do not use settings like spoof app version or disable layout updates, as some flags are bound to the app version the server responds
 
@@ -60,11 +62,18 @@
 | 45798295                               | causes the feed to not display anything (videos, shorts, etc...)                                                                         | `$` `×`
 | 45830793                               | apply new font for navigation bar button labels                                                                                          | `$` `゜`
 
+# from 21.41.525 (SECONDARY / EXTENDED)
+
+| numeric flag            | description                                                                                                                              | legend markers
+|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------|----------------------
+| 45848341                | [mute button in the video player watch page](https://github.com/MorpheApp/morphe-patches/issues/2277#issuecomment-6154840840)            | 
+
 # from 21.42.243
 
 | numeric flag            | description                                                                                                                              | legend markers
 |-------------------------|------------------------------------------------------------------------------------------------------------------------------------------|----------------------
-| 45817650 - colored gradient effect inside "You / Library" page (like in YT Music) `゜`
+| 45768382                | [seeking pill head in player with skipped duration time inside](https://github.com/MorpheApp/morphe-patches/issues/3938)                 | 
+| 45817650                | colored gradient effect inside "You / Library" page (like in YT Music)                                                                   | `゜`
 
 # from 21.47.483
 
@@ -82,5 +91,5 @@
 
 | numeric flag            | description                                                                                                                              | legend markers
 |-------------------------|------------------------------------------------------------------------------------------------------------------------------------------|----------------------
-| 45819518                | apply new title heading font in the main pages (home, library, etc...)                                                                   | 
-| 45865753                | apply new title heading font in settings (also affects morphe settings activity)                                                         | 
+| 45819518                | apply new title heading font in pages (home, library, settings, etc...)                                                                  | 
+| 45865753                | apply new title heading font in settings (blocking 45819518 also makes blocking this flag pointless)                                     | 
