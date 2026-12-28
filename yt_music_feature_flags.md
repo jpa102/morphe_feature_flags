@@ -12,6 +12,7 @@
 > * `゜` has a different behavior *(buggy a/b testing flag? a "dependency" of a flag? short-lived a/b flag? buggy when blocked? only god knows this)*
 > * `<` are flags only available and working in *older* versions (has an effect if blocked or forced)
 > * flags that are `styled` like this need to be active for the feature to work properly
+> * [flag descriptions that are hyperlinked are found by other users](#)
 >
 > it is advised that you do not use settings like spoof app version as some flags are bound to the app version the server responds
 
@@ -47,3 +48,10 @@
 | 45767191                         | only the like, dislike, and download buttons are rendered in the player                                                                  | `$`
 | 45774226                         | last playing track in the miniplayer will not play (like cold starting the app), but switching to another track will crash the app       | `$`
 | 45772645, 45775212               | will not play any tracks and shows up with a playback id error                                                                           | `$` `？`
+
+# from 9.43.51
+
+| numeric flag            | description                                                                                                                              | legend markers
+|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------|----------------------
+| 45823962                | [floating rounded miniplayer design](https://github.com/MorpheApp/morphe-patches/issues/2277#issuecomment-6531995082)                    | `$`
+
